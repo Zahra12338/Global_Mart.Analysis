@@ -1,0 +1,24 @@
+Project Title: Business Performance and Profitability Dashboard
+Objective:
+ To analyze sales and profitability using Power BI.
+Tools Used:
+•	Microsoft Excel
+•	Microsoft Power BI
+•	Power Query
+Data Preparation:
+•	Removed duplicates.
+•	Corrected data types.
+•	Removed invalid records.
+•	Created Year, Month, and Quarter columns.
+Dashboard Features:
+•	KPI Cards
+•	Revenue by Region
+•	Revenue by Product Category
+•	Monthly Revenue Trend
+•	Profit Margin by Category
+•	Supplier Profit Analysis
+Key Insights:
+•	Revenue exceeded 505M.
+•	Profit exceeded 138M.
+•	Profit margin was 27.43%.
+•	Regional and category analysis identified the strongest contributors to business performance.
